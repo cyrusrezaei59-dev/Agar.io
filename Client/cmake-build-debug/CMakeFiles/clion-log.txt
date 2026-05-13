@@ -1,0 +1,7 @@
+/media/mohammadhassan/0BF9780F9CFE072F/hassan/clion/clion-2016.3.4/bin/cmake/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" "/media/mohammadhassan/0BF9780F9CFE072F/hassan/پروژه agar.io/Client (copy)"
+Testing against Qt
+Local Qt found!
+Adjust CMAKE_PREFIX_PATH
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /media/mohammadhassan/0BF9780F9CFE072F/hassan/پروژه agar.io/Client (copy)/cmake-build-debug

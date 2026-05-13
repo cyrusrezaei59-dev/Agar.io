@@ -1,0 +1,4 @@
+/media/mohammadhassan/0BF9780F9CFE072F/hassan/پروژه agar.io/Client (copy)/cmake-build-debug/CMakeFiles/edit_cache.dir
+/media/mohammadhassan/0BF9780F9CFE072F/hassan/پروژه agar.io/Client (copy)/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/media/mohammadhassan/0BF9780F9CFE072F/hassan/پروژه agar.io/Client (copy)/cmake-build-debug/CMakeFiles/Client.dir
+/media/mohammadhassan/0BF9780F9CFE072F/hassan/پروژه agar.io/Client (copy)/cmake-build-debug/CMakeFiles/Client_automoc.dir
